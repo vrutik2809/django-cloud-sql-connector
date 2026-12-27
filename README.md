@@ -11,7 +11,7 @@ adapter forwards traffic inside the application process.
 ## Quick start
 
 Use Python 3.12+ and a compatible Django 5.0+ release. From this checkout
-install the PostgreSQL extra and configure [Google credentials](docs/authentication.md).
+install the PostgreSQL extra and configure [Google credentials](https://github.com/vrutik2809/django-cloud-sql-connector/blob/main/docs/authentication.md).
 
 ```sh
 uv venv --python 3.12
@@ -65,10 +65,10 @@ Models and migration files need no changes.
 
 ## Guides
 
-- [Installation](docs/installation.md) and [settings](docs/configuration.md)
-- [Password and IAM login](docs/authentication.md)
-- [Deployment](docs/deployment.md) and [troubleshooting](docs/troubleshooting.md)
-- [Testing](docs/testing.md), [contributing](CONTRIBUTING.md) and [releases](docs/releasing.md)
+- [Installation](https://github.com/vrutik2809/django-cloud-sql-connector/blob/main/docs/installation.md) and [settings](https://github.com/vrutik2809/django-cloud-sql-connector/blob/main/docs/configuration.md)
+- [Password and IAM login](https://github.com/vrutik2809/django-cloud-sql-connector/blob/main/docs/authentication.md)
+- [Deployment](https://github.com/vrutik2809/django-cloud-sql-connector/blob/main/docs/deployment.md) and [troubleshooting](https://github.com/vrutik2809/django-cloud-sql-connector/blob/main/docs/troubleshooting.md)
+- [Testing](https://github.com/vrutik2809/django-cloud-sql-connector/blob/main/docs/testing.md), [contributing](https://github.com/vrutik2809/django-cloud-sql-connector/blob/main/CONTRIBUTING.md) and [releases](https://github.com/vrutik2809/django-cloud-sql-connector/blob/main/docs/releasing.md)
 
 PostgreSQL is the only supported engine. Django's optional Psycopg pool
 and `dbshell` are unsupported.
