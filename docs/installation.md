@@ -1,4 +1,4 @@
-# Installing the beta
+# Installing the connector
 
 Use Python 3.12 or newer with a compatible Django version. The minimum pair
 is Python 3.12 and Django 5.0. Choose a maintained Django release for deployment.
@@ -9,11 +9,11 @@ From a local checkout, build the wheel with `uv build`. From your application's
 directory, replace the path below with that wheel's location.
 
 ```sh
-uv add "/path/to/dist/django_cloud_sql_connector-0.1.0b1-py3-none-any.whl[postgresql]"
+uv add "/path/to/dist/django_cloud_sql_connector-<version>-py3-none-any.whl[postgresql]"
 ```
 
-Once published, pin this prerelease explicitly with
-`uv add "django-cloud-sql-connector[postgresql]==0.1.0b1"`.
+For a published version, use
+`uv add "django-cloud-sql-connector[postgresql]"`.
 Configure [authentication](authentication.md) and follow the
 [quick start](../README.md#quick-start). Each Django database alias can
 select its own engine and Cloud SQL configuration.

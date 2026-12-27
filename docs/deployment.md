@@ -1,4 +1,4 @@
-# Deploying the beta
+# Deploying the connector
 
 Keep the first rollout in staging. Verify the identity, instance name and
 network from the actual application worker. See Google's

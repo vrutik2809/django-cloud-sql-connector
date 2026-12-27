@@ -7,13 +7,12 @@ include = ["/src", "/tests", "/docs", "/CHANGELOG.md", "/README.md"]
 
 [project]
 name = "django-cloud-sql-connector"
-version = "0.1.0b1"
+version = "0.0.0"
 description = "Django PostgreSQL backend using the Google Cloud SQL Python Connector"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = ["Django>=5.0.0", "cloud-sql-python-connector>=1.24.4"]
 classifiers = [
-  "Development Status :: 4 - Beta",
   "Framework :: Django",
   "Programming Language :: Python :: 3 :: Only",
   "Topic :: Database",

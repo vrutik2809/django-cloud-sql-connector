@@ -1,6 +1,6 @@
 # Working on django-cloud-sql-connector
 
-This beta package connects Django to Cloud SQL via Google's Python Connector.
+This package connects Django to Cloud SQL via Google's Python Connector.
 PostgreSQL is the first backend. Keep the connector lifecycle and configuration
 independent of driver details so MySQL can follow later.
 
@@ -33,8 +33,9 @@ uv run --extra postgresql pytest
 uv build
 ```
 
-Maintain at least 90% unit coverage. Update docs and CHANGELOG.md for user-facing
-changes, including breaking changes. Use Conventional Commits and preserve user
-edits. Keep PEP 440 beta versions and the Beta classifier until real Cloud SQL
-validation is recorded per docs/releasing.md. Obtain explicit approval for
-stable promotion, publishing, pushing or creating releases.
+Maintain at least 90% unit coverage. Update docs for user-facing changes and
+mark breaking changes in Conventional Commit titles. Preserve user edits.
+Use short-lived branches and squash PRs into main. Release Please manages
+versions and CHANGELOG.md. See docs/releasing.md for the release process.
+Obtain explicit approval before pushing, merging release PRs, creating releases
+or publishing manually.

@@ -1,6 +1,6 @@
 # Django Cloud SQL Connector
 
-**Beta · 0.1.0b1** — Live Cloud SQL validation is pending. Use a test
+**Live Cloud SQL validation is pending.** Use a test
 environment before adopting this backend for production.
 
 Connect Django to Cloud SQL for PostgreSQL without a proxy sidecar. Django
@@ -68,7 +68,7 @@ Models and migration files need no changes.
 - [Installation](docs/installation.md) and [settings](docs/configuration.md)
 - [Password and IAM login](docs/authentication.md)
 - [Deployment](docs/deployment.md) and [troubleshooting](docs/troubleshooting.md)
-- [Testing](docs/testing.md), [contributing](CONTRIBUTING.md) and [beta releases](docs/releasing.md)
+- [Testing](docs/testing.md), [contributing](CONTRIBUTING.md) and [releases](docs/releasing.md)
 
-PostgreSQL is the only engine in this beta. Django's optional Psycopg pool
+PostgreSQL is the only supported engine. Django's optional Psycopg pool
 and `dbshell` are unsupported.
