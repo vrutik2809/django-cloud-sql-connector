@@ -7,7 +7,7 @@ include = ["/src", "/tests", "/docs", "/CHANGELOG.md", "/README.md"]
 
 [project]
 name = "django-cloud-sql-connector"
-version = "0.0.0"
+version = "0.1.0"
 description = "Django PostgreSQL backend using the Google Cloud SQL Python Connector"
 readme = "README.md"
 requires-python = ">=3.12"
