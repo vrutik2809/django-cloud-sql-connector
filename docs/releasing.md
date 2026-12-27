@@ -4,7 +4,8 @@ Current status is **0.1.0b1, unreleased**. Real Cloud SQL validation is pending.
 
 ## One-time setup
 
-1. In GitHub, create a `pypi` environment restricted to `main`. Configure
+1. In GitHub, configure the `pypi` environment to allow only the
+   `release/` branches you intend to publish from. Configure
    required reviewers so an authorized maintainer approves each upload.
 2. In [PyPI Trusted Publishers](https://docs.pypi.org/trusted-publishers/adding-a-publisher/),
    register the GitHub owner and repository, workflow filename `publish.yml`
@@ -13,8 +14,9 @@ Current status is **0.1.0b1, unreleased**. Real Cloud SQL validation is pending.
 
 ## Publishing a beta
 
-Merging a pull request into `main` runs the reusable CI workflow on the merged
-revision. Direct pushes and unmerged closures never initiate publication.
+Only pull requests merged into branches starting with `release/` trigger
+publishing. The workflow runs reusable CI on the merged revision.
+Direct pushes, unmerged closures and merges into `main` skip publishing.
 After the matrix and quality checks pass, the publishing job uses GitHub OIDC
 to upload the verified wheel and source archive. Only that job can request
 an identity token. Confirm the distribution license before approving publication.
